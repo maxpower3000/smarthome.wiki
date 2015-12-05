@@ -1,4 +1,4 @@
-## [[feature overview|Feature-Overview]]
+## [[Feature overview|Feature-Overview]]
 
 ## Installation
 
